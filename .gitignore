@@ -10,7 +10,6 @@
 /public/web_sayt/img_customer
 /public/web_sayt/img_category
 /storage
-.env
 .env.backup
 .phpunit.result.cache
 docker-compose.override.yml
@@ -22,3 +21,4 @@ yarn-error.log
 storage
 
 
+config.bat
